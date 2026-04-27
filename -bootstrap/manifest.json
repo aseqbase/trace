@@ -1,0 +1,10 @@
+{
+    "Image":"person-walking",
+    "Name":"Trace",
+    "Description":"To track and manage website visitors",
+    "Access": 900000000,
+    "Reference": "aseqbase/trace",
+    "PreInstalls": [],
+    "PostInstalls": [],
+    "MetaData":[]
+}
