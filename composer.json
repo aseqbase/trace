@@ -1,5 +1,5 @@
 {
-    "name":"Trace",
+    "name":"aseqbase/trace",
     "description":"To track and manage website visitors",
     "type": "package",
     "license": "GPL-3.0-only",
